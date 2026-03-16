@@ -4,13 +4,13 @@ This project demonstrates the powerful Cross Platform Compatibility Using Wasm, 
 
 
 
-#### 1\. Initialization and Activation Scripts
+### 1\. Initialization and Activation Scripts
 
 To get started, you must set up and activate the Emscripten SDK (emsdk).
 
 
 
-Step 1: Activate the SDK
+#### Step 1: Activate the SDK
 
 Run the following command in your terminal within the emsdk directory:
 
@@ -19,6 +19,8 @@ Run the following command in your terminal within the emsdk directory:
 **Bash**
 
 ./emsdk activate latest
+
+
 
 #### Step 2: Set Environment Variables
 
@@ -32,7 +34,9 @@ Important: Do not forget to activate the latest SDK for the current user in your
 
 source ./emsdk\_env.sh
 
-Step 3: Permanent Setup (Optional)
+
+
+#### Step 3: Permanent Setup (Optional)
 
 If you want to avoid executing source ./emsdk\_env.sh every time you open a new terminal, you can follow the instructions given by the emsdk activate command above to add this command to your startup scripts (e.g., your .bashrc or .zshrc file).
 
@@ -42,7 +46,7 @@ For more info, visit Emscripten Downloads for detailed activation and deployment
 
 
 
-\## 2. Project Implementation
+### 2\. Project Implementation
 
 Here we get to see how a C program can be compiled to a Wasm binary, showing compatibility between web-browsers and Node.js environments.
 
@@ -64,7 +68,7 @@ int main() {
 
 }
 
-Implementation for Web Browsers
+**Implementation for Web Browsers**
 
 Compile the code to generate an HTML wrapper and the Wasm binary:
 
@@ -78,7 +82,7 @@ Result: Open hello\_world.html in a browser to see the output executed at near-n
 
 
 
-Implementation for Node.js
+**Implementation for Node.js**
 
 Compile the code specifically for a backend environment:
 
